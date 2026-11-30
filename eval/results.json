@@ -1,36 +1,37 @@
 {
-  "evaluated_at": "2026-11-23",
+  "evaluated_at": "2026-11-30",
   "corpus": {
-    "n_pages": 433,
-    "n_chunks": 1581,
+    "n_pages": 421,
+    "n_chunks": 1579,
     "sites": [
       "OFSP (assurance maladie)",
-      "ch.ch (portail officiel de la Confédération)",
       "ge.ch (État de Genève)"
     ],
-    "fetched_at": "2026-11-23"
+    "fetched_at": "2026-11-30"
   },
   "results": [
     {
       "config": "BM25 seul",
       "n": 40,
-      "hit_at_1": 0.65,
+      "hit_at_1": 0.625,
       "recall_at_5": 0.875,
-      "mrr_at_10": 0.7460416666666666,
+      "mrr_at_10": 0.7314880952380952,
       "misses": [
         "Mon propriétaire peut-il augmenter le loyer comme il veut ?",
         "Comment demander la naturalisation suisse ?",
+        "Quels documents dois-je avoir sur moi en tant que résident étranger ?",
         "Comment résilier mon bail ?"
       ]
     },
     {
       "config": "BM25 + synonymes métier",
       "n": 40,
-      "hit_at_1": 0.75,
+      "hit_at_1": 0.725,
       "recall_at_5": 0.95,
-      "mrr_at_10": 0.8254166666666667,
+      "mrr_at_10": 0.8029166666666665,
       "misses": [
-        "Comment demander la naturalisation suisse ?"
+        "Comment demander la naturalisation suisse ?",
+        "Quels documents dois-je avoir sur moi en tant que résident étranger ?"
       ]
     }
   ]
